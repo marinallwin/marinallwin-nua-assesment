@@ -1,0 +1,54 @@
+@import '../../styles/variables';
+
+.wrapper {
+  display: flex;
+  align-items: center;
+  gap: $gap-sm;
+  background: $bg-gray;
+  padding: 6px;
+  border-radius: $radius;
+  width: fit-content;
+
+  button {
+    width: 36px;
+    height: 36px;
+    background: $bg-white;
+    border: 1px solid $border;
+    border-radius: $radius;
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: $text;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    &:hover:not(:disabled) {
+      background: $primary;
+      color: white;
+      border-color: $primary;
+    }
+
+    &:disabled {
+      opacity: 0.4;
+    }
+  }
+
+  span {
+    min-width: 36px;
+    text-align: center;
+    font-size: 1rem;
+    font-weight: 600;
+    color: $text;
+  }
+}
+
+@media (max-width: 600px) {
+  .wrapper button {
+    width: 32px;
+    height: 32px;
+  }
+
+  .wrapper span {
+    min-width: 32px;
+  }
+}

@@ -1,0 +1,95 @@
+@import '../../styles/variables';
+
+.card {
+  background: $bg-white;
+  border-radius: $radius-lg;
+  border: 1px solid $border;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  transition: 0.2s;
+
+  &:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  }
+}
+
+.imageLink {
+  display: block;
+}
+
+.imageWrapper {
+  height: 260px;
+  padding: $gap-lg;
+  background: $bg-gray;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+  }
+}
+
+.content {
+  padding: $gap-md;
+  display: flex;
+  flex-direction: column;
+  gap: $gap-sm;
+  flex: 1;
+}
+
+.title {
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: $text;
+  line-height: 1.3;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  min-height: 40px;
+
+  &:hover {
+    color: $primary;
+  }
+}
+
+.price {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: $text;
+}
+
+.addButton {
+  width: 100%;
+  padding: 11px;
+  background: $primary;
+  color: white;
+  font-weight: 600;
+  font-size: 0.95rem;
+  border-radius: $radius;
+
+  &:hover:not(:disabled) {
+    background: $primary-dark;
+  }
+
+  &:disabled {
+    background: #9ca3af;
+  }
+}
+
+@media (max-width: 900px) {
+  .imageWrapper {
+    height: 220px;
+  }
+}
+
+@media (max-width: 600px) {
+  .imageWrapper {
+    height: 200px;
+  }
+}

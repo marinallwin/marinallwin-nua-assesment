@@ -1,0 +1,61 @@
+@import '../../styles/variables';
+
+.gallery {
+  display: flex;
+  flex-direction: column;
+  gap: $gap-lg;
+}
+
+.mainImage {
+  width: 100%;
+  height: 480px;
+  object-fit: contain;
+  background: $bg-gray;
+  border-radius: $radius;
+  padding: 24px;
+}
+
+.thumbnails {
+  display: flex;
+  gap: $gap-md;
+  overflow-x: auto;
+
+  img {
+    width: 90px;
+    height: 90px;
+    object-fit: contain;
+    background: $bg-gray;
+    border-radius: $radius;
+    cursor: pointer;
+    padding: 10px;
+    border: 2px solid transparent;
+    flex-shrink: 0;
+
+    &:hover {
+      border-color: $primary;
+    }
+  }
+}
+
+@media (max-width: 900px) {
+  .mainImage {
+    height: 380px;
+  }
+
+  .thumbnails img {
+    width: 75px;
+    height: 75px;
+  }
+}
+
+@media (max-width: 600px) {
+  .mainImage {
+    height: 280px;
+    padding: $gap-lg;
+  }
+
+  .thumbnails img {
+    width: 65px;
+    height: 65px;
+  }
+}
