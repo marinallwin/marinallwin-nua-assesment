@@ -84,7 +84,7 @@ npm test
 
 ## Live Demo
 
-[Add URL here after deployment]
+https://marinallwin-nua-assesment.vercel.app/
 
 ## Notes
 
